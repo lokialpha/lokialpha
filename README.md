@@ -56,7 +56,7 @@ I’m **Aung Aung** (Ace), a software developer and product builder based in Tha
   <a href="https://github.com/lokialpha?tab=overview">
     <picture>
       <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg">
-      <img src="./assets/activity.svg" width="100%" alt="From 1 Jan to 25 Dec 2026, I made 73 contributions on 29 days. Public repositories by primary language — TypeScript 7, JavaScript 7, HTML 3, CSS 1.">
+      <img src="./assets/activity.svg" width="100%" alt="My last 365 days on GitHub, with an animated contribution snake, active days and top languages across public repositories. Updated daily.">
     </picture>
   </a>
 </p>

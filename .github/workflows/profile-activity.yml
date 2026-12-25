@@ -1,0 +1,41 @@
+name: Daily profile activity
+
+'on':
+  schedule:
+    # 07:23 in Bangkok (UTC+7).
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'lokialpha/lokialpha' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Render both calendars and the contribution snake
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I .github/scripts/profile_activity.py
+
+      - name: Publish changed activity images
+        shell: bash
+        run: |
+          files=(assets/activity.svg assets/activity-mobile.svg)
+          git add -- "${files[@]}"
+          if git diff --cached --quiet -- "${files[@]}"; then
+            echo "Both activity images are current."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh profile activity and contribution snake' -- "${files[@]}"
+          git push origin HEAD:refs/heads/main
