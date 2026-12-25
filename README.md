@@ -15,13 +15,13 @@ I’m **Aung Aung** (Ace), a software developer and product builder based in Tha
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lokialpha/Loki-Daty"><img src="./assets/daty.svg" width="100%" alt="Loki-Daty repository"></a>
+      <a href="https://github.com/lokialpha/Loki-Daty"><img src="./assets/loki-daty-v2.webp" width="100%" alt="Loki-Daty calendar, Card Studio and Time Capsule"></a>
       <h3><a href="https://github.com/lokialpha/Loki-Daty">Loki-Daty</a></h3>
       <p>Get offline birthday reminders, design cards, and write a letter to your future self.</p>
       <sub>React Native · Expo · SQLite</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lokialpha/AlphaBook"><img src="./assets/book.svg" width="100%" alt="AlphaBook repository"></a>
+      <a href="https://github.com/lokialpha/AlphaBook"><img src="./assets/alphabook.webp" width="100%" alt="AlphaBook sign-in page for shared reading sessions"></a>
       <h3><a href="https://github.com/lokialpha/AlphaBook">AlphaBook</a></h3>
       <p>Join a reading group, track your progress, and discuss the book as you go.</p>
       <sub>React · React Native · Supabase</sub>
@@ -29,16 +29,16 @@ I’m **Aung Aung** (Ace), a software developer and product builder based in Tha
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lokialpha/alphatech-shop"><img src="./assets/shop.svg" width="100%" alt="AlphaTech Shop repository"></a>
+      <a href="https://github.com/lokialpha/alphatech-shop"><img src="./assets/alphatech.jpg" width="100%" alt="AlphaTech Shop catalog with category and price filters"></a>
       <h3><a href="https://github.com/lokialpha/alphatech-shop">AlphaTech Shop</a></h3>
       <p>Compare plan prices and durations, then order through Telegram.</p>
       <sub>React · TypeScript · Tailwind CSS</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lokialpha/lokimovies"><img src="./assets/movies.svg" width="100%" alt="LokiMovies repository"></a>
-      <h3><a href="https://github.com/lokialpha/lokimovies">LokiMovies</a></h3>
-      <p>Browse films by genre, search by title, and look up cast members.</p>
-      <sub>Next.js · TypeScript</sub>
+      <p align="center"><a href="https://johnnychangandco.com/"><img src="./assets/johnny-chang-current.webp" width="84%" alt="Johnny Chang &amp; Co. jewelry collections and custom design options"></a></p>
+      <h3><a href="https://johnnychangandco.com/">Johnny Chang &amp; Co.</a></h3>
+      <p>Choose a metal, stone and setting, then send your design to a jeweler for review.</p>
+      <sub>Next.js · TypeScript · Prisma · PostgreSQL</sub>
     </td>
   </tr>
 </table>
