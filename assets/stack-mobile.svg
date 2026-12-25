@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 301" width="360" height="301" role="img" aria-labelledby="title">
+<title id="title">Web, mobile, backend and tools</title>
+<style>text{font-family:"Helvetica Neue",Arial,sans-serif}.mono{font-family:Menlo,Consolas,monospace}</style>
+<g transform="translate(0 0)"><rect y="2" width="360" height="69" rx="11" fill="#141226"/>
+<g transform="translate(30 36)" fill="none" stroke="#bf9bff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"><path d="M-9 -7 -17 0 -9 7M9 -7 17 0 9 7M3 -13 -3 13"/></g>
+<text x="61" y="29" fill="#bf9bff" font-size="15" font-weight="bold">Web</text>
+<text x="61" y="51" fill="#f0edf9" font-size="14">TypeScript · JavaScript · React · Next.js</text></g>
+<g transform="translate(0 76)"><rect y="2" width="360" height="69" rx="11" fill="#141226"/>
+<g transform="translate(30 36)" fill="none" stroke="#70dae7" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"><rect x="-10" y="-16" width="20" height="32" rx="4"/><path d="M-3 -12H3 M-2 12H2"/></g>
+<text x="61" y="29" fill="#70dae7" font-size="15" font-weight="bold">Mobile</text>
+<text x="61" y="51" fill="#f0edf9" font-size="14">React Native · Expo · SQLite</text></g>
+<g transform="translate(0 152)"><rect y="2" width="360" height="69" rx="11" fill="#141226"/>
+<g transform="translate(30 36)" fill="none" stroke="#f6a3cb" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"><ellipse cy="-10" rx="13" ry="5"/><path d="M-13 -10V10C-13 17 13 17 13 10V-10 M-13 0C-13 7 13 7 13 0"/></g>
+<text x="61" y="29" fill="#f6a3cb" font-size="15" font-weight="bold">Backend</text>
+<text x="61" y="51" fill="#f0edf9" font-size="14">Node.js · Supabase · PostgreSQL</text></g>
+<g transform="translate(0 228)"><rect y="2" width="360" height="69" rx="11" fill="#141226"/>
+<g transform="translate(30 36)" fill="none" stroke="#87baff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"><rect x="-16" y="-13" width="32" height="26" rx="4"/><path d="M-9 -5 -3 0 -9 5M1 5H9"/></g>
+<text x="61" y="29" fill="#87baff" font-size="15" font-weight="bold">Tools</text>
+<text x="61" y="51" fill="#f0edf9" font-size="14">Python · Git · GitHub</text></g>
+
+</svg>

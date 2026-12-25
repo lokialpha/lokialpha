@@ -1,135 +1,64 @@
-<!-- ===================== -->
-<!--  LOKIALPHA | DARK NEON -->
-<!-- ===================== -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=LOKIALPHA&fontAlignY=38&desc=Build%20Clean.%20Ship%20Fast.%20Repeat.&descAlignY=58&animation=twinkling&color=0:0f172a,100:7c3aed" />
+  <img src="./assets/ace.svg" width="100%" alt="Ace | Software Developer &amp; Product Builder">
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&center=true&vCenter=true&width=780&height=45&lines=Web+Dev+%E2%80%A2+Automation+Builder+%E2%80%A2+Digital+Product+Creator;JavaScript+%7C+Node.js+%7C+Python;Turning+ideas+into+usable+products;Lokialpha+Lab+%F0%9F%9A%80" />
+I’m **Aung Aung** (Ace), a software developer and product builder based in Thailand. As founder of **Alpha Tech**, I build online stores and automation tools. My apps Loki-Daty and AlphaBook support both English and Burmese.
+
+<p>
+  <a href="https://aungaung.org/"><img src="./assets/portfolio.svg" height="31" alt="Portfolio"></a>
+  <a href="https://github.com/lokialpha?tab=repositories"><img src="./assets/github.svg" height="31" alt="GitHub repositories"></a>
+  <a href="mailto:alphavat.mm@gmail.com"><img src="./assets/email.svg" height="31" alt="Email Ace"></a>
 </p>
 
-<p align="center">
-  <a href="https://lokialpha.site">
-    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://products.lokialpha.site">
-    <img src="https://img.shields.io/badge/Products-111827?style=for-the-badge&logo=shopify&logoColor=white" />
-  </a>
-  <a href="https://github.com/lokialpha">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## Selected projects
 
----
-
-## 🧩 About
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260"/>
-
-- 🧠 I build **real-world web apps & automation tools**
-- 🔥 Focus: **digital products, bots, scripts, SEO-ready sites**
-- 🛠 Stack: **JavaScript / Node.js / Python**
-- 🎯 Goal: **ship projects people can actually use**
-- 📬 Reach me at **alphavat.mm@gmail.com**
-
----
-
-## 🔮 Now Building (2026)
-- 🛒 **products.lokialpha.site** → manual + auto delivery system  
-- 🤖 **Automation Lab** → bots / scripts for creators & businesses  
-- 🌍 **Portfolio vNext** → cleaner UI + better case studies  
-
----
-
-## ⚙️ Tech Stack (Neon)
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,python,ts,react,next,html,css,tailwind,git,github,linux,vscode&perline=6" />
-</p>
-
----
-
-👋 Hi, I’m Aung Aung.  
-Founder of **LOKIALPHA** — building clean web projects, automation tools,  
-and real-world digital products.
-
-**Build it right first. Automate later.**
-
----
-
-## 🧰 What I Can Build (Services)
-- ✅ **Websites** (landing pages, portfolios, SEO-ready sites)
-- ✅ **Web Apps** (dashboards, admin panels, product systems)
-- ✅ **Automation** (scripts, data workflows, content pipelines)
-- ✅ **Bots** (Telegram helpers, delivery bots, utility bots)
-
----
-
-## 🚀 Featured Projects
 <table>
-<tr>
-<td width="50%">
-
-### 🟣 Lokialpha Portfolio
-**Live:** https://lokialpha.site  
-- Modern UI / Clean design  
-- SEO essentials  
-- Fast loading  
-
-</td>
-<td width="50%">
-
-### 🛒 Digital Products Platform
-**Live:** https://products.lokialpha.site  
-- Manual + Auto delivery  
-- Product lifecycle system  
-- Built for scaling  
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🤖 Automation Lab
-- Telegram bots / helper scripts  
-- Content workflow automation  
-- Productivity tools  
-
-</td>
-<td width="50%">
-
-### 🧪 Experiments
-- Refactors & improvements  
-- Mini tools  
-- New features weekly  
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lokialpha/Loki-Daty"><img src="./assets/daty.svg" width="100%" alt="Loki-Daty repository"></a>
+      <h3><a href="https://github.com/lokialpha/Loki-Daty">Loki-Daty</a></h3>
+      <p>Get offline birthday reminders, design cards, and write a letter to your future self.</p>
+      <sub>React Native · Expo · SQLite</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lokialpha/AlphaBook"><img src="./assets/book.svg" width="100%" alt="AlphaBook repository"></a>
+      <h3><a href="https://github.com/lokialpha/AlphaBook">AlphaBook</a></h3>
+      <p>Join a reading group, track your progress, and discuss the book as you go.</p>
+      <sub>React · React Native · Supabase</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lokialpha/alphatech-shop"><img src="./assets/shop.svg" width="100%" alt="AlphaTech Shop repository"></a>
+      <h3><a href="https://github.com/lokialpha/alphatech-shop">AlphaTech Shop</a></h3>
+      <p>Compare plan prices and durations, then order through Telegram.</p>
+      <sub>React · TypeScript · Tailwind CSS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/lokialpha/lokimovies"><img src="./assets/movies.svg" width="100%" alt="LokiMovies repository"></a>
+      <h3><a href="https://github.com/lokialpha/lokimovies">LokiMovies</a></h3>
+      <p>Browse films by genre, search by title, and look up cast members.</p>
+      <sub>Next.js · TypeScript</sub>
+    </td>
+  </tr>
 </table>
 
----
+## Tech stack
 
-## 📊 Stats (Dark Mode Friendly)
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Web — TypeScript, JavaScript, React, Next.js. Mobile — React Native, Expo, SQLite. Backend — Node.js, Supabase, PostgreSQL. Tools — Python, Git, GitHub.">
+</picture>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lokialpha&theme=tokyonight" />
-</p>
+## GitHub activity
 
----
-
-## 📫 Contact
-<p align="center">
-  <a href="mailto:alphavat.mm@gmail.com">
-    <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/lokialpha">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+<p>
+  <a href="https://github.com/lokialpha?tab=overview">
+    <picture>
+      <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg">
+      <img src="./assets/activity.svg" width="100%" alt="From 1 Jan to 25 Dec 2026, I made 73 contributions on 29 days. Public repositories by primary language — TypeScript 7, JavaScript 7, HTML 3, CSS 1.">
+    </picture>
   </a>
 </p>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="220"/>
-</p>
-
-<p align="center"><b>🟣 Keep building. Keep shipping.</b></p>
+*Build it right first. Automate later.*

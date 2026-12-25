@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 106 34" width="106" height="34" role="img" aria-labelledby="title">
+<title id="title">Portfolio</title>
+<style>text{font-family:"Helvetica Neue",Arial,sans-serif}.mono{font-family:Menlo,Consolas,monospace}</style>
+<rect x=".5" y=".5" width="105" height="33" fill="#673ac2" stroke="#9d7aef" rx="8"/>
+<g transform="translate(20 17) scale(.86)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><circle r="9"/><ellipse rx="4.2" ry="9"/><path d="M-9 0H9"/></g>
+<text x="34" y="22" font-size="14" font-weight="bold" fill="#f9f5ff">Portfolio</text>
+</svg>
